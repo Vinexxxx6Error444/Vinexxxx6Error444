@@ -1,7 +1,7 @@
  ### Olá eu sou o Marcus Vinicius 🏆
 
  
-[![Vinicius GitHub stats](https://github-stats-extended.vercel.app/api?username=Vinexxxx6Error444)](https://github.com/stats-organization/github-stats-extended)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Vinexxxx6Error444&show_icons=true&include_all_commits=true&theme=chartreuse-dark)](https://github-stats-extended.vercel.app/api?username=Vinexxxx6Error444&show_icons=true&include_all_commits=true&theme=chartreuse-dark)
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Vinexxxx6Error444&langs_count=4&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=Vinexxxx6Error444&langs_count=4&theme=dark_github)
 
